@@ -225,7 +225,7 @@ const AIInsights = () => {
               <div className="bg-slate-700/50 rounded-lg p-3">
                 <div className="flex justify-between items-center mb-2">
                   <span className="text-gray-400 text-sm">Response Time</span>
-                  <span className="text-blue-400 font-semibold">< 2 seconds</span>
+                  <span className="text-blue-400 font-semibold">&lt; 2 seconds</span>
                 </div>
                 <div className="w-full bg-slate-600 rounded-full h-2">
                   <div className="bg-blue-500 h-2 rounded-full" style={{ width: '98%' }}></div>
