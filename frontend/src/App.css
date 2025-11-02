@@ -1,34 +1,59 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+.App {
+  min-height: 100vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.stat-card {
+  @apply bg-slate-800/50 backdrop-blur-sm border border-blue-500/20 rounded-lg p-6 transition-all hover:border-blue-500/40 hover:shadow-lg hover:shadow-blue-500/10;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.chart-container {
+  @apply bg-slate-800/50 backdrop-blur-sm border border-blue-500/20 rounded-lg p-6;
 }
 
-.App-link {
-    color: #61dafb;
+.status-online {
+  @apply text-green-400;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.status-warning {
+  @apply text-yellow-400;
+}
+
+.status-offline {
+  @apply text-red-400;
+}
+
+.energy-flow {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
+
+.grid-pattern {
+  background-image: 
+    linear-gradient(rgba(59, 130, 246, 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 130, 246, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.recharts-tooltip-wrapper {
+  outline: none !important;
+}
+
+.recharts-default-tooltip {
+  @apply bg-slate-800/95 backdrop-blur-md border border-blue-500/30 rounded-lg shadow-xl !important;
+}
+
+.recharts-tooltip-label {
+  @apply text-white font-semibold mb-2 !important;
+}
+
+.recharts-tooltip-item {
+  @apply text-gray-300 !important;
 }
